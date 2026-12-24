@@ -1,43 +1,82 @@
-<!--
-**pizzaparth/pizzaparth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Parth Pancholi
 
-Here are some ideas to get you started:
+Computer science student at **Vellore Institute of Technology** and quantitative developer at **Ksan Relay**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi there, I'm Parth Pancholi 👋
+I work where mathematics meets software. I write numerical engines from first principles, train models, and build the tools around them.
 
-I am a Computer Science student and developer focused on the intersection of **Core Mathematics**, **Physics**, and **Computational Simulations**. I enjoy building systems where abstract mathematical concepts come to life through code.
+[Portfolio](https://parthpancholi.vercel.app) · [LinkedIn](https://linkedin.com/in/parthpancholi) · [Email](mailto:dev.parthpancholi@outlook.com)
 
----
+## Selected work
 
-### 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+### [Lexis](https://github.com/pizzaparth/lexis) · [website](https://pizzalexis.vercel.app)
 
-### 🎓 Academic Focus (Theoretical Foundations)
-My work is heavily rooted in high-level mathematics, which I apply to problem-solving and algorithmic efficiency:
-* **Calculus & Analysis:** Modeling dynamic systems and rate-of-change simulations.
-* **Statistics & Probability:** Stochastic modeling and data-driven decision agents.
-* **Graph Theory:** Network topology and pathfinding optimization.
-* **Discrete Mathematics:** Logic, set theory, and formal verification.
+Searches experimental data for the short equation behind it, then tries to prove that equation wrong. The genetic search is written from scratch on NumPy and uses physical units to rule out impossible formulas.
 
-### 🧪 Research & Interests
-* **Physics Simulations:** Implementing Newtonian mechanics and kinematics in Python/JS.
-* **AI/ML Architectures:** Developing rational agents and environmental problem-solving models.
-* **Cloud Computing:** Exploring virtualization techniques and container orchestration.
-* **Computer Vision:** Face extraction and spatial awareness using OpenCV.
+- Recovers the exact law in 91% of runs across 25 laws of physics on clean data, and in 77% with 10% noise.
+- Labelled all 40 results from tables of pure noise as unsupported.
 
----
+`Python` `NumPy` `FastAPI` `React`
 
-### 📫 Get in Touch
-* **Portfolio:** https://pizzaparth.github.io/web
-* **Discord Username:** chxxru
+### [Tensora](https://github.com/pizzaparth/tensora) · [website](https://pizzatensora.vercel.app)
 
-> "Mathematics is the language in which God has written the universe." — Galileo Galilei
+A deep-learning framework written from scratch, with a Rust engine and a Python API. Tensors, automatic differentiation, matrix multiplication and convolution are all implemented in the project, with no `unsafe` code.
+
+- Trains a small convolutional network to 98.6% on MNIST in under a minute on a laptop CPU.
+- Checks every gradient against finite differences, and layers and optimizers against PyTorch.
+
+`Rust` `Python` `PyO3`
+
+### [Rivet](https://github.com/pizzaparth/rivet) · [website](https://pizzarivet.vercel.app)
+
+Reads a repository and maps how every file, class and function depends on the rest. It finds call paths, import cycles, hotspots and unused code, from the terminal or a local dashboard.
+
+- Includes CodeDNA, a small query language: `functions where complexity > 10 sort by churn`.
+- Supports Python, JavaScript and TypeScript, and runs entirely on your own computer.
+
+`Rust` `tree-sitter` `React` `Three.js`
+
+### [UrbanFix](https://github.com/pizzaparth/urbanfix) · [DOI](https://doi.org/10.5281/zenodo.25037883)
+
+A civic complaint platform. Citizens report potholes, litter and graffiti with a photo, a YOLOv8 model checks it, and ward staff take the complaint through to a public repair record.
+
+- Covers the mobile app, REST API, trained models and research export.
+- Archived on Zenodo as citable software.
+
+`React Native` `Node.js` `MongoDB` `PyTorch` `YOLOv8`
+
+### [Edge](https://github.com/pizzaparth/edge) · in development
+
+A research lab for trading strategies. It proposes strategies, tests them on historical data, then tries hard to show that the good-looking ones are luck. It never places a trade.
+
+- Has its own strategy language, in which looking into the future is a compile error.
+- Counts every strategy it tries and raises the bar for significance to match.
+
+`Rust` `WebAssembly`
+
+## More projects
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [Suryastra](https://github.com/pizzaparth/suryastra) ([live](https://suryastra.vercel.app)) | Forecasts solar storms an hour ahead and warns rescue teams when NavIC positions become unreliable. Team project. | Python, XGBoost, LightGBM, Three.js |
+| [State](https://github.com/pizzaparth/state) ([live](https://vectorstate.vercel.app)) | A kanban board that measures finished work. The demo runs Postgres inside the browser. | Next.js, TypeScript, PostgreSQL |
+| [MxAiCombat](https://github.com/pizzaparth/MxAiCombat) | Labels off-road terrain pixel by pixel for an unmanned ground vehicle. Team project. | PyTorch, DINOv2, OpenCV, ESP32 |
+| [StateGraph](https://github.com/pizzaparth/StateGraph) | Lays out decisions as a graph, with AI agents that research each branch. Team project. | React, TypeScript, Express, SQLite |
+| [Tessera](https://github.com/pizzaparth/tessera) | Saves what you learn in AI chats as linked markdown notes. | React, TypeScript, Express |
+| [Fourier image simulator](https://github.com/pizzaparth/fourier-image-decomposition-simulator) | Redraws any image as a chain of rotating circles. | Python, NumPy, OpenCV |
+
+## Tools I use
+
+| Area | Tools |
+|:--|:--|
+| Languages | Python, Rust, TypeScript, JavaScript, C, C++, Java, SQL |
+| Machine learning | PyTorch, YOLOv8, XGBoost, LightGBM, Whisper, Ollama |
+| Mathematics and simulation | NumPy, SciPy, OpenCV, Manim |
+| Web and mobile | React, Next.js, React Native, Node.js, Express, FastAPI |
+| Data and delivery | PostgreSQL, MongoDB, SQLite, Docker, GitHub Actions, Google Cloud |
+
+## Background
+
+- **Quantitative Developer**, Ksan Relay. Current.
+- **AI/ML Intern**, AssistFlow Pvt. Ltd.
+- **B.Tech in Computer Science and Engineering**, Vellore Institute of Technology, Bhopal. Since August 2025.
+- **Winner**, GenAI Hackathon, and **Winner**, SOCF, GSOC Innovator Club.
